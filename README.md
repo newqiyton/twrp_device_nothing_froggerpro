@@ -31,7 +31,7 @@ Manifest        | https://github.com/nebrassy/platform_manifest_twrp_aosp.git
 > [!NOTE]
 > Please don't ask for support until I add it sometime later.
 
-> [!BUGS]
+> BUGS:
 > Slot switch wont work
 ## Checklist
 
