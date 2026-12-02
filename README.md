@@ -1,7 +1,7 @@
-# twrp_device_nothing_froggerPro
+# twrp_device_nothing_froggerpro
 TWRP for Nothing phone 4a pro
 
-Recovery tree for the Nothing Phone (4a) Pro, codenamed `froggerPro`.
+Recovery tree for the Nothing Phone (4a) Pro, codenamed `froggerpro`.
 
 
 ## Information
@@ -31,6 +31,8 @@ Manifest        | https://github.com/nebrassy/platform_manifest_twrp_aosp.git
 > [!NOTE]
 > Please don't ask for support until I add it sometime later.
 
+> [!BUGS]
+> Slot switch wont work
 ## Checklist
 
 ### Functionality
@@ -46,14 +48,13 @@ Manifest        | https://github.com/nebrassy/platform_manifest_twrp_aosp.git
     - [x] FastbootD
     - [x] Screen and brightnesss
     - [x] Touchscreen
-    - [x] Unmount
     - [x] MTP
     - [x] Filesystem/Mounts
-    - [x] Slot switch
+    - [ ] Slot switch
     - [x] Haptics
 - [x] Settings persistence
 - [x] Data decryption
     - [x] Without a password
     - [x] With a password
 
-Thanks to dx4m for providing battery and otg support
+Thanks to dx4m for providing battery, haptic and otg support
